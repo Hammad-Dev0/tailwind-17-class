@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tailwind Transform Demo</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white min-h-screen flex flex-col items-center justify-center gap-10">
+
+  <h1 class="text-3xl font-bold mb-6">Tailwind Transform Playground</h1>
+
+  <!-- Card 1 -->
+  <div class="w-40 h-40 bg-purple-600 flex items-center justify-center rounded-xl
+              transform transition-all duration-300 ease-in-out
+              hover:scale-110 hover:rotate-6 hover:-translate-y-2">
+    Hover Me
+  </div>
+
+  <!-- Card 2 -->
+  <div class="w-40 h-40 bg-blue-500 flex items-center justify-center rounded-xl
+              transform transition-all duration-300 ease-in-out
+              hover:scale-105 hover:-rotate-6 hover:translate-x-3">
+    Move & Rotate
+  </div>
+
+  <!-- Card 3 -->
+  <div class="w-40 h-40 bg-green-500 flex items-center justify-center rounded-xl
+              transform transition-all duration-300 ease-in-out
+              hover:skew-x-6 hover:skew-y-3 hover:scale-110">
+    Skew
+  </div>
+
+  <!-- Card 4 -->
+  <div class="w-40 h-40 bg-pink-500 flex items-center justify-center rounded-xl
+              transform transition-all duration-500 ease-in-out
+              hover:rotate-12 hover:scale-125">
+    Zoom
+  </div>
+
+  <!-- Card 5 -->
+  <div class="w-40 h-40 bg-yellow-500 text-black flex items-center justify-center rounded-xl
+              transform transition-all duration-300 ease-in-out
+              hover:-translate-x-5 hover:translate-y-2 hover:scale-105">
+    Slide
+  </div>
+
+  <!-- Button Example -->
+  <button class="mt-10 px-6 py-3 bg-indigo-600 rounded-lg font-semibold
+                 transform transition-all duration-200 ease-in-out
+                 hover:scale-110 hover:rotate-3 active:scale-95">
+    Animated Button
+  </button>
+
+</body>
+</html>
